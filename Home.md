@@ -112,4 +112,7 @@ const ajaxCall = (ajaxreq, success, cancel, error, retry) => {
 export default ajaxCall;
 ```
 
+## History / Inspiration
+  Way back in feb 2018, i'm just play around about this concept for my boredom, and abandon this library when its almost done.
+
 #### Multiple request is still waiting for our BAE (BUILDER, AMBITIOUS, ENTHUSIASTIC) @nicho to contribute.
