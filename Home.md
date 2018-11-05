@@ -115,4 +115,4 @@ export default ajaxCall;
 ## History / Inspiration
   Way back in feb 2018, i just play around about this concept for my boredom, and abandon this library when its almost done. The main concept of this library is to force the developer to follow the standards, generalize and uniform the code base. Prevent issues or bad practice handling asynchronous calls. And to be lazy :). 
 
-#### For Multiple request, still waiting for our one of the BAE (BUILDER, AMBITIOUS, ENTHUSIASTIC) contribute @nicho.
+#### For Multiple request, still waiting for our one of the BAE (BUILDER, AMBITIOUS, ENTHUSIASTIC) contributor @nicho.
