@@ -1,21 +1,21 @@
 ### repo: https://github.com/juztinlazaro/rxjx-agile-request
 
-ACTION, because this is async action so we need to use middleware for redux which is redux-observable.
-How to use middle or redux-observable with rxjs-agile-request library
+### ACTION request
+because this is async action so we need to use a middleware for redux to handle this method / action, which is redux-observable.
 
-https://github.com/juztinlazaro/rxjs-agile-request/blob/master/src/stores/actions/blog/blog.epic.js
+###### How to use redux-observable with rxjs-agile-request library?
 
 ### Principle: 
 middleware epic
   -  lazy utils request method from rxjs-agile-request library, reference please check the link. 
-     `WIP documentation`.  - @chelzea
+     `WIP documentation, explanation`.  - @chelzea
      https://github.com/juztinlazaro/rxjx-agile-request/blob/master/src/agileRequest/index.js
   -  you only need to do is declare / produce an action for your request.
-  noted: `Nobody is perfect but standards help us to be perfect - Justin Lazaro 💯 :)`
+  note: `Nobody is perfect but standards help us to be perfect - Justin Lazaro 💯 :)`
   ```
    in Agile request, we standardize to have an action of loading, success, error, retry (optional), cancel (optional, recommended if the data is to large). - Documentation WIP - @chelzea
   ```  
-example: for get request.
+#### example: agile get request.
 ```
 import {
   getRequest,
@@ -36,16 +36,20 @@ export const getBlogEpic = action$ => {
     },
   };
 
-  return getRequest2(object);
+  return getRequest(object);
 };
 ```
 simple right?
 
 ---
-Behind the scenes what rxjs-agile-request doing,
+### Behind the scenes what rxjs-agile-request doing,
+`request methods`
 https://github.com/juztinlazaro/rxjx-agile-request/blob/master/src/agileRequest/index.js
+
+`Ajax call`
 https://github.com/juztinlazaro/rxjx-agile-request/blob/master/src/agileRequest/ajax.js
 ```
+
 import { of } from 'rxjs/observable/of';
 import { _throw } from 'rxjs/observable/throw';
 
@@ -108,4 +112,4 @@ const ajaxCall = (ajaxreq, success, cancel, error, retry) => {
 export default ajaxCall;
 ```
 
---- Multiple request is still waiting for @nicho to contribute :) 
+--- Multiple request is still waiting for our BAE (BADASS, AWESOME, ENTHUSIASTIC) @nicho to contribute.
