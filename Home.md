@@ -1,11 +1,20 @@
-repo: https://github.com/juztinlazaro/rxjx-agile-request
+### repo: https://github.com/juztinlazaro/rxjx-agile-request
 
-ACTION, because this is async action so we need to use middleware which is middleware epic from redux-observable.
-https://github.com/juztinlazaro/rxjx-agile-request/blob/master/src/stores/actions/blog/blog.epic.js
+ACTION, because this is async action so we need to use middleware for redux which is redux-observable.
+How to use middle or redux-observable with rxjs-agile-request library
 
+https://github.com/juztinlazaro/rxjs-agile-request/blob/master/src/stores/actions/blog/blog.epic.js
+
+### Principle: 
 middleware epic
-  -  lazy utils request method from rxjs-agile-request library
-  - you only need to do is declare / produce an action for your request.
+  -  lazy utils request method from rxjs-agile-request library, reference please check the link. 
+     `WIP documentation`.  - @chelzea
+     https://github.com/juztinlazaro/rxjx-agile-request/blob/master/src/agileRequest/index.js
+  -  you only need to do is declare / produce an action for your request.
+  noted: `Nobody is perfect but standards help us to be perfect - Justin Lazaro 💯 :)`
+  ```
+   in Agile request, we standardize to have an action of loading, success, error, retry (optional), cancel (optional, recommended if the data is to large). - Documentation WIP - @chelzea
+  ```  
 example: for get request.
 ```
 import {
@@ -98,3 +107,5 @@ const ajaxCall = (ajaxreq, success, cancel, error, retry) => {
 
 export default ajaxCall;
 ```
+
+--- Multiple request is still waiting for @nicho to contribute :) 
