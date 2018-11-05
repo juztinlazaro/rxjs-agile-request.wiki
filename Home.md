@@ -1,7 +1,7 @@
 ### repo: https://github.com/juztinlazaro/rxjx-agile-request
 
-### ACTION request
-because this is async action so we need to use a middleware for redux to handle this method / action, which is redux-observable.
+### ACTION
+because this is for async action so we need to use a middleware for redux to handle this method / action, which is redux-observable.
 
 ###### How to use redux-observable with rxjs-agile-request library?
 
