@@ -112,4 +112,4 @@ const ajaxCall = (ajaxreq, success, cancel, error, retry) => {
 export default ajaxCall;
 ```
 
---- Multiple request is still waiting for our BAE (BADASS, AWESOME, ENTHUSIASTIC) @nicho to contribute.
+--- Multiple request is still waiting for our BAE (BUILDER, AMBITIOUS, ENTHUSIASTIC) @nicho to contribute.
