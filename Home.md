@@ -1,6 +1,3 @@
-@here
-Check you yung bagong enhanced patter ko sa redux-observable, same approach pa rin current, enhanced pattern alng
-
 repo: https://github.com/juztinlazaro/rxjx-agile-request
 
 ACTION, because this is async action so we need to use middleware which is middleware epic from redux-observable.
